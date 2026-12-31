@@ -1,0 +1,8 @@
+{
+  "type": "video",
+  "version": "1.0",
+  "title": "t",
+  "html": "<a class=\"preview-runtime\" href=\"/proxy?url=https://ATTACKER/sw.js\">x</a>",
+  "width": 500,
+  "height": 300
+}
