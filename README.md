@@ -6,6 +6,7 @@ I look for vulnerabilities in open-source software and report them privately to 
 
 | Project | Issue | Severity | Advisory |
 |---|---|---|---|
+| [SignXML](https://github.com/XML-Security/signxml) | Small unsigned documents exhaust CPU or memory before the signature is checked | Moderate | [GHSA-62hr-cmmj-jhv2](https://github.com/XML-Security/signxml/security/advisories/GHSA-62hr-cmmj-jhv2) · [write-up](writeups/signxml-work-before-signature.md) |
 | [TimeTracker](https://github.com/DRYTRIX/TimeTracker) | Moving a time entry to another project skips the access check (CWE-639, CWE-863) | Moderate, 5.4 | [GHSA-9h49-q9gg-6vmm](https://github.com/DRYTRIX/TimeTracker/security/advisories/GHSA-9h49-q9gg-6vmm) · [write-up](writeups/timetracker-access-check.md) |
 
 I add reports here only after the maintainers publish them.
