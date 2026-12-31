@@ -6,7 +6,7 @@
 | [niteCTF 2026](nitectf-2026/README.md) | 11-13 December 2026 | 7: crypto, web, web3, pwn, hardware |
 | [CSCTF 2026](csctf-2026/README.md) | 6-8 November 2026 | 23: forensics, web, reverse, crypto, machine learning and more |
 | [SpookyCTF 2026](spookyctf-2026/README.md) | 6-7 November 2026 | 3: web, crypto |
-| [HI Cyber Con 2026](hicybercon-2026/README.md) | 30 October - 1 November 2026 | 4: hardware, crypto, forensics, misc |
+| [HI Cyber Con 2026](hicybercon-2026/README.md) | 30 October - 1 November 2026 | 7: hardware, crypto, forensics, reverse, pwn, misc |
 
 Some to start with:
 
